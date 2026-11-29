@@ -1,0 +1,52 @@
+======================================================================
+PREDIKSI KEPUASAN PENGGUNA
+======================================================================
+[OK] Model berhasil dimuat
+jelek ada di vocabulary : False
+bagus ada di vocabulary : True
+[OK] Database terkoneksi
+[OK] Input berhasil dibaca
+[OK] Stopword : 154
+============================================================
+CLEANING
+aplikasi eror
+============================================================
+CASE FOLDING
+aplikasi eror
+============================================================
+TOKEN
+['aplikasi', 'eror']
+============================================================
+NORMALISASI
+['aplikasi', 'eror']
+============================================================
+STOPWORD
+['aplikasi', 'eror']
+============================================================
+STEMMING
+['aplikasi', 'eror']
+Hasil stemming : ['aplikasi', 'eror']
+============================================================
+HASIL STEMMING
+aplikasi eror
+============================================================
+MEMBENTUK TF-IDF
+============================================================
+Stemming : aplikasi eror
+Jumlah fitur aktif : 2
+aplikasi 0.48207669836573425
+eror 0.876129018405847
+[OK] TF-IDF berhasil
+jelek ada : False
+bagus ada : True
+buruk ada : True
+bagus sekali ada : True
+['Negatif' 'Positif']
+============================================================
+HASIL PREDIKSI
+============================================================
+Negatif
+[OK] Hasil prediksi disimpan
+============================================================
+PREDIKSI BERHASIL
+============================================================
