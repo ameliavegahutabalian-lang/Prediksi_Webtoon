@@ -1,0 +1,308 @@
+/* ==========================================
+   BODY
+========================================== */
+
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:#f5f5f5;
+}
+
+.container{
+    width:95%;
+    max-width:1200px;
+    margin:20px auto;
+    padding:30px;
+}
+
+/* ==========================================
+   JUDUL
+========================================== */
+
+h1{
+    text-align:center;
+    color:#198754;
+    margin-bottom:30px;
+}
+
+h2{
+    color:#198754;
+    margin-bottom:15px;
+}
+
+.tanggal{
+    text-align:center;
+    color:#777;
+    margin-bottom:20px;
+}
+
+/* ==========================================
+   CARD
+========================================== */
+
+.card{
+    background:#fff;
+    padding:20px;
+    margin-bottom:25px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,.1);
+}
+
+/* ==========================================
+   TABLE
+========================================== */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:#fff;
+}
+
+table th{
+    background:#198754;
+    color:white;
+    padding:12px;
+}
+
+table td{
+    padding:12px;
+    border:1px solid #ddd;
+    vertical-align:top;
+}
+
+/* ==========================================
+   TF-IDF
+========================================== */
+
+.tfidf-table{
+    width:100%;
+    border-collapse:collapse;
+    font-size:13px;
+}
+
+.tfidf-table th{
+    background:#0d6efd;
+    color:white;
+}
+
+.tfidf-table td{
+    border:1px solid #ddd;
+}
+
+.tfidf-table tr:nth-child(even){
+    background:#f9f9f9;
+}
+
+/* ==========================================
+   PRE
+========================================== */
+
+pre{
+    white-space:pre-wrap;
+    word-break:break-word;
+    font-size:12px;
+}
+
+/* ==========================================
+   BUTTON
+========================================== */
+
+.button-group{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin-top:30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 25px;
+    background:#198754;
+    color:white;
+    text-decoration:none;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.btn:hover{
+    opacity:.9;
+}
+
+/* ==========================================
+   DECISION TREE
+========================================== */
+
+.tree-image{
+    text-align:center;
+    margin-top:20px;
+    overflow:auto;
+}
+
+.tree-image img{
+    width:700px;
+    max-width:100%;
+    height:auto;
+    display:block;
+    margin:auto;
+    border:1px solid #ddd;
+    border-radius:10px;
+    box-shadow:0 3px 8px rgba(0,0,0,.2);
+}
+
+.caption{
+    margin-top:15px;
+    text-align:center;
+}
+
+/* ==========================================
+   PRINT
+========================================== */
+
+@media print{
+
+    body{
+        background:white !important;
+    }
+
+    .container{
+        width:100%;
+        margin:0;
+        padding:10px;
+    }
+
+    .card{
+        box-shadow:none;
+        border:none;
+        page-break-inside:avoid;
+    }
+
+    table{
+        page-break-inside:auto;
+    }
+
+    tr{
+        page-break-inside:avoid;
+    }
+
+    /* SEMBUNYIKAN TOMBOL */
+
+    #no-print{
+        display:none !important;
+        visibility:hidden !important;
+    }
+
+}
+
+/* ==========================================
+   PRINT
+========================================== */
+
+@media print {
+
+    @page{
+        margin:15mm;
+    }
+
+    body{
+        background:#fff !important;
+        margin:0;
+        padding:0;
+    }
+
+    /* sembunyikan tombol */
+    #no-print,
+    .button-group{
+        display:none !important;
+    }
+
+    /* rapikan report */
+    .container{
+        width:100%;
+        max-width:100%;
+        margin:0;
+        padding:0;
+    }
+
+    .card{
+        box-shadow:none;
+        border:none;
+        page-break-inside:avoid;
+        break-inside:avoid;
+    }
+
+    table{
+        width:100%;
+        border-collapse:collapse;
+    }
+
+    tr{
+        page-break-inside:avoid;
+        break-inside:avoid;
+    }
+
+    .tree-image{
+    text-align:center;
+    margin-top:20px;
+    overflow:hidden;
+    }
+
+    .tree-image img{
+        width:100%;
+        max-width:100%;
+        height:auto;
+    }
+
+}
+
+/* =========================================
+   ROW REPORT
+========================================= */
+
+.row-report{
+
+    display:flex;
+
+    gap:20px;
+
+    align-items:flex-start;
+
+    margin-bottom:25px;
+
+}
+
+.left-card{
+
+    flex:1.2;
+
+}
+
+.right-card{
+
+    flex:0.8;
+
+}
+
+/* =========================================
+   PIE CHART
+========================================= */
+
+.chart-container{
+
+    width:100%;
+
+    max-width:350px;
+
+    height:350px;
+
+    margin:auto;
+
+}
+
+.chart-container canvas{
+
+    width:100% !important;
+
+    height:100% !important;
+
+}
